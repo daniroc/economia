@@ -16,10 +16,14 @@
     "svelte": "^5.16.0",
     "svelte-check": "^4.1.1",
     "typescript": "^5.7.2",
-    "vite": "^6.0.3",
-    "vite-plugin-pwa": "^0.21.1"
+    "vite": "^5.4.19",
+    "vite-plugin-pwa": "^0.20.5"
   },
   "dependencies": {
     "firebase": "^11.0.2"
+  },
+  "engines": {
+    "node": ">=20.10.0",
+    "npm": ">=10.0.0"
   }
 }

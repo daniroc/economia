@@ -54,3 +54,17 @@ Luego entra a:
 
 - `http://localhost:4173/static/demo.html` (vista visual rápida)
 - `http://localhost:4173/` (archivos del proyecto)
+
+
+## Solución al error de dependencias en `npm install`
+
+Si veías un conflicto de peers con `@sveltejs/kit`, la causa habitual es mezclar `vite@6` con versiones de plugins que todavía esperan `vite@5`.
+
+Este proyecto está fijado para compatibilidad estable en:
+
+- `@sveltejs/kit@^2.17.1`
+- `svelte@^5.16.0`
+- `vite@^5.4.19`
+- `vite-plugin-pwa@^0.20.5`
+
+Con esa combinación no necesitas `--force` ni `--legacy-peer-deps`.
